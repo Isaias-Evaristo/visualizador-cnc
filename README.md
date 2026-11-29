@@ -1,5 +1,8 @@
 # Visualizador CNC
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![SVG](https://img.shields.io/badge/SVG-FFB13B?logo=svg&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![GitHub CLI](https://img.shields.io/badge/GitHub_CLI-24292F) ![PowerShell](https://img.shields.io/badge/PowerShell-245A91) ![ScreenToGif](https://img.shields.io/badge/ScreenToGif-47848F)
+
+
 
 
 Edite um programa em código G e visualize a trajetória em 2D. Clique em uma linha para destacar o movimento e conferir as coordenadas de partida e chegada.
