@@ -1,4 +1,4 @@
-\# Visualizador CNC
+﻿# Visualizador CNC
 
 
 
