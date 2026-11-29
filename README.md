@@ -10,9 +10,9 @@ Desenvolvi o Visualizador CNC para estudar como cada instrução em código G se
 
 ![Demonstração do Visualizador CNC: edição da linha 4 e atualização da trajetória](assets/demo.gif)
 
-> **Do código à trajetória**
->
-> A linha de código e o segmento correspondente aparecem em azul.
+### Do código à trajetória
+
+A linha de código e o segmento correspondente aparecem em azul.
 
 
 
@@ -50,4 +50,4 @@ O visualizador aceita movimentos G0 e G1 no plano XY, com coordenadas absolutas 
 ## Contato
 
 [![LinkedIn de Isaías Evaristo](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/isaias-evaristo-69504b430)
-[![Enviar e-mail](https://img.shields.io/badge/E--mail-245A91?style=flat&logo=maildotru&logoColor=white)](mailto:isaias-evaristo156@hotmail.com)
+[![Enviar e-mail](https://img.shields.io/badge/E--mail-C62828?style=flat&logo=maildotru&logoColor=white)](mailto:isaias-evaristo156@hotmail.com)
