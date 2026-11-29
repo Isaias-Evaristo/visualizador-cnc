@@ -57,6 +57,11 @@ button {
   font: inherit;
 }
 
+#visualizar {
+  position: relative;
+  top: -35px;
+}
+
 figure {
   margin: 0;
   text-align: center;
@@ -80,6 +85,7 @@ svg {
     grid-template-columns: 1fr;
   }
 }
+
 .codigo .comando {
   display: block;
   width: 100%;
