@@ -4,13 +4,15 @@
 
 
 
-Edite um programa em código G e visualize a trajetória em 2D. Clique em uma linha para destacar o movimento e conferir as coordenadas de partida e chegada.
+Desenvolvi o Visualizador CNC para estudar como cada instrução em código G se traduz em um movimento da ferramenta. A aplicação desenha a trajetória em 2D e, ao selecionar uma linha do programa, mostra o trecho correspondente e suas coordenadas de início e fim.
 
 
 
 ![Demonstração do Visualizador CNC: edição da linha 4 e atualização da trajetória](assets/demo.gif)
 
-*A linha selecionada aparece em azul junto com o trecho correspondente da trajetória.*
+> **Do código à trajetória**
+>
+> A linha de código e o segmento correspondente aparecem em azul.
 
 
 
@@ -47,5 +49,5 @@ O visualizador aceita movimentos G0 e G1 no plano XY, com coordenadas absolutas 
 
 ## Contato
 
-- [LinkedIn de Isaías Evaristo](https://www.linkedin.com/in/isaias-evaristo-69504b430)
-- [isaias-evaristo156@hotmail.com](mailto:isaias-evaristo156@hotmail.com)
+[![LinkedIn de Isaías Evaristo](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/isaias-evaristo-69504b430)
+[![Enviar e-mail](https://img.shields.io/badge/E--mail-245A91?style=flat&logo=maildotru&logoColor=white)](mailto:isaias-evaristo156@hotmail.com)
