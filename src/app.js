@@ -149,7 +149,9 @@ function desenhar(linhas) {
         segmento.setAttribute("stroke-width", "5");
         svg.append(segmento);
         const tipo = linha.tipo === "rapido" ? "Movimento rápido" : "Movimento linear";
-        descricao.textContent = `${tipo} de ${mostrarPonto(inicio)} até ${mostrarPonto(fim)}.`;
+        const comprimento = Math.hypot(fim.x - inicio.x, fim.y - inicio.y);
+        const milimetros = comprimento.toLocaleString("pt-BR", { maximumFractionDigits: 2 });
+        descricao.textContent = `${tipo} de ${mostrarPonto(inicio)} até ${mostrarPonto(fim)}. Comprimento: ${milimetros} mm.`;
       } else if (linha.tipo === "comentario") {
         descricao.textContent = "Esta linha é um comentário e não gera movimento.";
       } else {
