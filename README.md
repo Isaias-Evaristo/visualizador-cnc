@@ -1,20 +1,18 @@
 # Visualizador CNC
 
-
-
-
-
 Desenvolvi o Visualizador CNC para estudar como cada instrução em código G se traduz em um movimento da ferramenta. A aplicação desenha a trajetória em 2D e, ao selecionar uma linha do programa, mostra o trecho correspondente e suas coordenadas de início e fim.
 
-
-
-![Demonstração do Visualizador CNC: edição da linha 4 e atualização da trajetória](assets/demo.gif)
+![Demonstração do Visualizador CNC](assets/demo-xyz.gif)
 
 ### Do código à trajetória
 
 A linha de código e o segmento correspondente aparecem em azul.
 
+As cores indicam a profundidade:
 
+- vermelho: Z negativo;
+- verde: Z positivo;
+- cinza: Z igual a zero.
 
 ## Tecnologias e ferramentas
 
@@ -22,32 +20,24 @@ A linha de código e o segmento correspondente aparecem em azul.
 
 ## Como experimentar
 
-
-
 1. Baixe ou clone o projeto e abra `src/index.html` no navegador.
 
-2. No exemplo, altere os dois valores `Y20` para `Y30` e clique em **Visualizar**.
+2. No exemplo, altere os valores `Y20` para `Y30` e clique em **Visualizar**.
 
-3. Selecione a linha 3. O lado direito do retângulo fica destacado, e o painel mostra o movimento de (40, 0) até (40, 30).
+3. Você também pode alterar os valores `X`, `Y` e `Z` para modificar a trajetória.
 
+4. Selecione uma linha para destacar o movimento correspondente e visualizar suas coordenadas de início e fim.
 
-
-O visualizador aceita movimentos G0 e G1 no plano XY, com coordenadas absolutas em milímetros.
-
-
+O visualizador aceita movimentos `G0` e `G1` no plano XY, com coordenadas absolutas X, Y e Z em milímetros.
 
 ## Documentação
 
-
-
 - [Caso de uso — Identificar uma linha do código G](docs/casos-de-uso/01-identificar-linha.md)
-
 - [Esboço da interface](docs/interface/rascunho.md)
-
 - [Diário do projeto](docs/diario.md)
-
 
 ## Contato
 
 [![LinkedIn de Isaías Evaristo](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/isaias-evaristo-69504b430)
+
 [![Enviar e-mail](https://img.shields.io/badge/E--mail-C62828?style=flat&logo=maildotru&logoColor=white)](mailto:isaias-evaristo156@hotmail.com)
