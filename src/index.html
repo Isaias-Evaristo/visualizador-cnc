@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
+
 <body>
   <main>
     <h1>Visualizador CNC</h1>
@@ -15,21 +16,28 @@
       <section>
         <h2>Código G</h2>
 
-        <label for="programa">Programa em milímetros</label>
-        <textarea id="programa" rows="5" cols="24" spellcheck="false">G0 X0 Y0
-G1 X40 Y0
-G1 X40 Y20
-G1 X0 Y20
-G1 X0 Y0</textarea>
+        <label for="programa">
+          Programa em milímetros (X, Y e Z)
+        </label>
 
-        <button id="visualizar" type="button">Visualizar</button>
+        <textarea id="programa" rows="5" cols="24" spellcheck="false">G0 X0 Y0 Z5
+G1 X40 Y0 Z0
+G1 X40 Y20 Z-2
+G1 X0 Y20 Z-2
+G1 X0 Y0 Z5</textarea>
+
+        <button id="visualizar" type="button">
+          Visualizar
+        </button>
 
         <ol class="codigo">
-          <li><code>G0 X0 Y0</code></li>
-          <li><code>G1 X40 Y0</code></li>
-          <li><code>G1 X40 Y20</code></li>
-          <li><code>G1 X0 Y20</code></li>
-          <li class="selecionada"><code>G1 X0 Y0</code></li>
+          <li><code>G0 X0 Y0 Z5</code></li>
+          <li><code>G1 X40 Y0 Z0</code></li>
+          <li><code>G1 X40 Y20 Z-2</code></li>
+          <li><code>G1 X0 Y20 Z-2</code></li>
+          <li class="selecionada">
+            <code>G1 X0 Y0 Z5</code>
+          </li>
         </ol>
       </section>
 
@@ -37,21 +45,43 @@ G1 X0 Y0</textarea>
         <h2>Trajetória 2D</h2>
 
         <figure>
-          <svg viewBox="0 0 280 160" role="img"
-               aria-labelledby="titulo-trajetoria">
+          <svg
+            viewBox="0 0 280 160"
+            role="img"
+            aria-labelledby="titulo-trajetoria"
+          >
             <title id="titulo-trajetoria">
-              Retângulo com o lado esquerdo destacado
+              Trajetória CNC no plano XY
             </title>
-            <rect x="20" y="20" width="240" height="120"
-                  fill="none" stroke="#64748b" stroke-width="2" />
-            <path d="M20 20V140" stroke="#2563eb" stroke-width="5" />
+
+            <rect
+              x="20"
+              y="20"
+              width="240"
+              height="120"
+              fill="none"
+              stroke="#64748b"
+              stroke-width="2"
+            />
+
+            <path
+              d="M20 20V140"
+              stroke="#2563eb"
+              stroke-width="5"
+            />
           </svg>
+
           <figcaption>40 × 20 mm</figcaption>
         </figure>
 
         <div class="detalhes">
-          <h3>Linha 5 · <code>G1 X0 Y0</code></h3>
-          <p>Movimento linear de (0, 20) até (0, 0).</p>
+          <h3>
+            Linha 5 · <code>G1 X0 Y0 Z5</code>
+          </h3>
+
+          <p>
+            Movimento linear de (0, 20, -2) até (0, 0, 5).
+          </p>
         </div>
       </section>
     </div>
