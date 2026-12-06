@@ -11,7 +11,15 @@ const formato = new Intl.NumberFormat("pt-BR", {
 });
 
 function mostrarPonto(ponto) {
-  return `(${formato.format(ponto.x)}, ${formato.format(ponto.y)}, ${formato.format(ponto.z)})`;
+  return `(${formato.format(ponto.x)}, ${formato.format(
+    ponto.y
+  )}, ${formato.format(ponto.z)})`;
+}
+
+function corDaProfundidade(z) {
+  if (z < 0) return "#dc2626";
+  if (z > 0) return "#16a34a";
+  return "#64748b";
 }
 
 function lerPrograma(texto) {
@@ -53,7 +61,9 @@ function lerPrograma(texto) {
           /^([XYZ])\s*([+-]?(?:\d+(?:\.\d*)?|\.\d+))/.exec(restante);
 
         if (!coordenada) {
-          throw new Error(`Linha ${numero}: confira as coordenadas X, Y e Z.`);
+          throw new Error(
+            `Linha ${numero}: confira as coordenadas X, Y e Z.`
+          );
         }
 
         const eixo = coordenada[1].toLowerCase();
@@ -71,7 +81,9 @@ function lerPrograma(texto) {
       }
 
       if (eixos.size === 0) {
-        throw new Error(`Linha ${numero}: informe pelo menos X, Y ou Z.`);
+        throw new Error(
+          `Linha ${numero}: informe pelo menos X, Y ou Z.`
+        );
       }
 
       linha.fim = destino;
@@ -113,6 +125,7 @@ function desenhar(linhas) {
   ];
 
   svg.setAttribute("viewBox", viewBox.join(" "));
+
   legenda.textContent = `${formato.format(largura)} × ${formato.format(
     altura
   )} mm`;
@@ -122,7 +135,8 @@ function desenhar(linhas) {
   tituloSvg.textContent = "Trajetória do programa no plano XY";
   svg.replaceChildren(tituloSvg);
 
-  const numeroSelecionado = lista.querySelector("li.selecionada")?.value;
+  const numeroSelecionado =
+    lista.querySelector("li.selecionada")?.value;
 
   lista.replaceChildren();
 
@@ -141,7 +155,7 @@ function desenhar(linhas) {
         `M ${inicio.x} ${-inicio.y} L ${fim.x} ${-fim.y}`
       );
 
-      segmento.setAttribute("stroke", "#64748b");
+      segmento.setAttribute("stroke", corDaProfundidade(fim.z));
       segmento.setAttribute("stroke-width", "2");
       segmento.setAttribute("vector-effect", "non-scaling-stroke");
 
@@ -184,7 +198,8 @@ function desenhar(linhas) {
       botaoAnterior = botao;
       segmentoAnterior = segmento;
 
-      tituloPainel.textContent = `Linha ${linha.numero} · ${linha.codigo}`;
+      tituloPainel.textContent =
+        `Linha ${linha.numero} · ${linha.codigo}`;
 
       if (segmento) {
         segmento.setAttribute("stroke", "#2563eb");
@@ -206,8 +221,9 @@ function desenhar(linhas) {
         });
 
         descricao.textContent =
-          `${tipo} de ${mostrarPonto(inicio)} até ${mostrarPonto(fim)}. ` +
-          `Comprimento no plano XY: ${milimetros} mm.`;
+          `${tipo} de ${mostrarPonto(inicio)} até ${mostrarPonto(
+            fim
+          )}. Comprimento no plano XY: ${milimetros} mm.`;
       } else if (linha.tipo === "comentario") {
         descricao.textContent =
           "Esta linha é um comentário e não gera movimento.";
