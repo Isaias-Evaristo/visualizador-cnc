@@ -2,7 +2,7 @@
 
 Desenvolvi o Visualizador CNC para estudar como cada instrução em código G se traduz em um movimento da ferramenta. A aplicação desenha a trajetória em 2D e, ao selecionar uma linha do programa, mostra o trecho correspondente e suas coordenadas de início e fim.
 
-![Demonstração do Visualizador CNC](assets/demo-xyz.gif)
+![Demonstração do Visualizador CNC](assets/demo-final.gif)
 
 ### Do código à trajetória
 
